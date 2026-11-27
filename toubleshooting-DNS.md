@@ -161,9 +161,7 @@ Le résolveur répond `NXDOMAIN` (le nom n'existe pas). La section AUTHORITY con
 
 On observe que :
 
-- le résolveur transmet bien la requête à 192.168.0.3, port UDP 53 ;
-- 192.168.0.3 ne renvoie **pas de réponse DNS** mais un message **ICMP Destination unreachable (Port unreachable)** ;
-- [À COMPLÉTER / ajuster selon ta capture : le résolveur interroge ensuite les serveurs racine d'Internet, puis renvoie `NXDOMAIN` au client.]
+- faute de réponse, le résolveur interroge un serveur racine d'Internet (193.0.14.129, paquets 4 à 7), qui répond « No such name » car le domaine `.lab` n'existe pas ; le résolveur renvoie alors « No such name » au client (paquet 8).]
 
 Un ICMP *Port unreachable* signifie que la machine 192.168.0.3 est joignable, mais qu'**aucun processus n'écoute sur le port UDP 53 de cette adresse**.
 
