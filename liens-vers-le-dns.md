@@ -1,1 +1,0 @@
-https://github.com/LiamBruyere/troubleshooting-/wiki/toubleshooting-DNS
