@@ -2,7 +2,7 @@
 
 - auteur : Bruyere Liam 
 - date : 21/12/2026 
-- usage des IAGs : utilisation de claude opus5.2 en effort moyen pour la correction d’orthographe, et la vérification de la bonne structure du document 
+- usage des IAGs : utilisation de claude opus5.2 en effort moyen pour la correction d’orthographe, la vérification de la bonne structure du document et afin d'avoir des indices lorsque j'étais bloqué
 
 ## 1. Bug report
 
